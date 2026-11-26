@@ -1,4 +1,4 @@
-# Hi, I'm Salasaba (Jerry) Simpson 👋
+# Hi, I'm Salasaba Simpson Jerry 👋
 
 **M.S. Business Analytics candidate at Webster University (St. Louis, MO)** · seeking Summer 2027 Business Analyst / Data Analyst internships
 
@@ -20,7 +20,7 @@ I turn messy data into clear answers with **Excel, SQL, Tableau and SPSS**, and 
 
 ## Certifications
 
-- Hands-On Data Science 2: Sales Dashboard with Tableau — LinkedIn Learning (2026)
+- Sales Dashboard with Tableau — LinkedIn Learning (2026)
 - From Data to Decisions: AI-Powered Insights — Webster University (2026)
 
-📫 [LinkedIn](https://www.linkedin.com/in/salasaba-simpson-jerry/) · salasabasimpsonjerry@gmail.com
+🌐 [salasabasimpson.github.io](https://salasabasimpson.github.io) · 📫 [LinkedIn](https://www.linkedin.com/in/salasaba-simpson-jerry/) · salasabasimpsonjerry@gmail.com
