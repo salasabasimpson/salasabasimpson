@@ -20,8 +20,8 @@ I turn messy data into clear answers with **Excel, SQL, Tableau, Power BI and SP
 
 ## Certifications
 
-- Power BI Data Modeling with DAX — LinkedIn Learning (2026)
-- Power BI: Dashboards for Beginners — LinkedIn Learning (2026)
+- Power BI Data Modeling with DAX — LinkedIn Learning, Dec 2026 ([certificate](certificates/Power_BI_Data_Modeling_with_DAX.pdf))
+- Power BI: Dashboards for Beginners — LinkedIn Learning, Dec 2026 ([certificate](certificates/Power_BI_Dashboards_for_Beginners.pdf))
 - Sales Dashboard with Tableau — LinkedIn Learning (2026)
 - From Data to Decisions: AI-Powered Insights — Webster University (2026)
 
