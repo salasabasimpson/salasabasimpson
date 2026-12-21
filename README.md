@@ -2,24 +2,26 @@
 
 **M.S. Business Analytics candidate at Webster University (St. Louis, MO)** · seeking Summer 2027 Business Analyst / Data Analyst internships
 
-I turn messy data into clear answers with **Excel, SQL, Tableau and SPSS**, and I bring hands-on experience from agriculture, livestock and agribusiness operations in the U.S., Uganda and Israel.
+I turn messy data into clear answers with **Excel, SQL, Tableau, Power BI and SPSS**, and I bring hands-on experience from agriculture, livestock and agribusiness operations in the U.S., Uganda and Israel.
 
 ## Projects
 
 | Project | Tools | What it answers |
 |---|---|---|
+| [Hog Profit Squeeze Analysis](https://github.com/salasabasimpson/hog-profit-squeeze-analysis) | Excel, Tableau, USDA data | Are U.S. hog farmers heading into a profit squeeze? (hog and corn prices, 2016–2026) |
 | [Airline On-Time Performance](https://github.com/salasabasimpson/airline-on-time-analysis) | Excel, PivotTables, storyboarding | Which month, location or passenger group has more on-time flights? (98,619 flights) |
 | [World Bike Revenue Analysis](https://github.com/salasabasimpson/worldbike-revenue-analysis) | Tableau | Where does revenue come from, how is it trending, and who are the top customers? (36,967 sales) |
 | [Tableau Sales Dashboard](https://github.com/salasabasimpson/tableau-sales-dashboard) | Tableau, calculated fields | Which regions and customers drive profit, and which lose money? |
 
 ## Skills
 
-- **Analysis & BI:** Microsoft Excel (PivotTables, Power Query, dashboards), SQL, Tableau, SPSS
-- **Learning now:** Power BI, Python (pandas)
+- **Analysis & BI:** Microsoft Excel (PivotTables, Power Query, SUMIFS, dashboards), SQL, Tableau (LOD expressions), Power BI (DAX), SPSS
 - **Methods:** data cleaning, data visualization, storytelling with data, KPI reporting, root cause analysis
 
 ## Certifications
 
+- Power BI Data Modeling with DAX — LinkedIn Learning (2026)
+- Power BI: Dashboards for Beginners — LinkedIn Learning (2026)
 - Sales Dashboard with Tableau — LinkedIn Learning (2026)
 - From Data to Decisions: AI-Powered Insights — Webster University (2026)
 
